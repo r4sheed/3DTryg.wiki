@@ -1,5 +1,8 @@
-## Functions
-- [Internal Functions](Internal-Functions)
+## Reference
+- [Functions](Functions)
+- [Callbacks](Callbacks)
+- [Definitions](Definitions)
+- [Enum](Enum)
 
 ## Instructions
 
