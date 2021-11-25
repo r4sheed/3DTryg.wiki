@@ -1,5 +1,5 @@
 ## Reference
-- [Internal Functions](Internal)
+- [Functions](Functions)
 
 ## Instructions
 
