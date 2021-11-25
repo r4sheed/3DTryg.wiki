@@ -1,5 +1,5 @@
 ## Reference
-- [Functions](Functions.md)
+- [Functions](Functions)
 
 ## Instructions
 
