@@ -8,7 +8,17 @@
 >* **Returns:**
 >    * Float value.
 
-The minimum value must be greater than or equal to 0
+The ``min`` value must be greater than or equal to 0
+
+***
+
+#### <a name="Tryg3D::CompressRotation">Tryg3D::CompressRotation`(Float:rotation)`</a>
+>* **Parameters:**
+>    * Float:rotation.
+>* **Returns:**
+>    * Float rotation value.
+
+Reduces rotations to range from 0.0 degrees to 360.0 degrees
 
 ***
 
@@ -18,7 +28,7 @@ The minimum value must be greater than or equal to 0
 >* **Returns:**
 >    * Float rotation value.
 
-Returns a rotation of -180.0 degrees to 180.0 degrees
+Reduces rotations to range from -180.0 degrees to 180.0 degrees
 
 ***
 
@@ -55,6 +65,8 @@ Swaps **_float_** values with each other
 >* **Returns:**
 >    * Return none.
 
+Increases the vector values in either direction.
+
 ***
 
 #### <a name="Tryg3D::NormalizeVector">Tryg3D::NormalizeVector`(&Float:x, &Float:y, &Float:z = 0.0)`</a>
@@ -63,8 +75,8 @@ Swaps **_float_** values with each other
 >    * &Float:y.
 >    * &Float:z = 0.0.
 >* **Returns:**
->    * Vector length.
+>    * Vector length (float).
 
-Converts a vector value to a range from 0 to 1
+Reduce a vector to a range from 0.0 to 1.0
 
 ***
