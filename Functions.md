@@ -1,2 +1,2 @@
 ## Reference
-- [Internal Functions](Internal Functions)
+- [Internal Functions](Internal-Functions)
