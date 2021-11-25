@@ -1,5 +1,5 @@
 ## Functions
-- [Internal](Internal)
+- [Internal Functions](Internal Functions)
 
 ## Instructions
 
