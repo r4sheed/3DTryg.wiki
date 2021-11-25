@@ -4,7 +4,7 @@
 >* **Parameters:**
 >    * const Float:min.
 >    * const Float:max.
->    * accuracy = TRYG3D_DEFAULT_RANDOM_ACCURACY.
+>    * accuracy - specifies the number of decimal places (default TRYG3D_DEFAULT_RANDOM_ACCURACY).
 >* **Returns:**
 >    * Float value.
 
@@ -56,12 +56,12 @@ Swaps **_float_** values with each other
 
 #### <a name="Tryg3D::RecoilVector">Tryg3D::RecoilVector`(&Float:vx, &Float:vy, &Float:vz, const Float:sx, const Float:sy, const Float:sz)`</a>
 >* **Parameters:**
->    * &Float:vx.
->    * &Float:vy.
->    * &Float:vz.
->    * const Float:sx.
->    * const Float:sy.
->    * const Float:sz.
+>    * &Float:vx - vector x.
+>    * &Float:vy - vector y.
+>    * &Float:vz - vector z.
+>    * const Float:sx - recoil value x.
+>    * const Float:sy - recoil value y.
+>    * const Float:sz - recoil value z.
 >* **Returns:**
 >    * Return none.
 
