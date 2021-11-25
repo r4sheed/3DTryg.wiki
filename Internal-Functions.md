@@ -1,4 +1,4 @@
-[Home](Home) ▸ [Functions](Functions) ▸ **Internal**
+[Home](Home) ▸ **Functions** ▸ **Internal Functions**
 
 #### <a name="Tryg3D::RandomFloat">Tryg3D::RandomFloat`(const Float:min, const Float:max, accuracy = TRYG3D_DEFAULT_RANDOM_ACCURACY)`</a>
 >* **Parameters:**
